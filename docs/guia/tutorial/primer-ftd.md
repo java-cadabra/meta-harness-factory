@@ -10,7 +10,7 @@ En la ficha de un dueño, las visitas de cada mascota salen en una tabla, de la 
 | ![Ficha de Jean Coleman antes del cambio: las visitas de Max y Samantha en una tabla de fecha y descripción, de la más antigua a la más reciente](../assets/capturas/c10-antes.png) | ![La misma ficha después: cada mascota con una línea vertical de visitas, la más reciente arriba y las futuras con la etiqueta «Upcoming»](../assets/capturas/c10-despues.png) |
 
 ## 1. Pide el cambio
-La tarea es la [issue #2](https://github.com/vicente-priego-aviles/meta-harness-petclinic/issues/2) del repositorio de pruebas. En una sesión de Claude Code dentro del proyecto basta con:
+La tarea es la [issue #2](https://github.com/java-cadabra/meta-harness-petclinic/issues/2) del repositorio de pruebas. En una sesión de Claude Code dentro del proyecto basta con:
 
 ```text
 Empieza la tarea #2
@@ -105,7 +105,7 @@ Refs: #2
  src/test/java/…/owner/domain/PetVisitsOrderTests.java  | 59 ++++
  src/test/java/…/owner/ui/OwnerControllerTests.java     | 45 ++++
 ```
-El código, los tests y los documentos del [brain](../ayuda/glosario.md#brain) van **en el mismo commit**. El mensaje sigue la convención del proyecto (aquí, [Conventional Commits](../ayuda/glosario.md#conventional-commits) con gitmoji, en inglés como el código); si no la siguiera, el [hook](../ayuda/glosario.md#hook) lo rechazaría y explicaría el formato. El agente **no hizo push ni abrió la [PR](../ayuda/glosario.md#pr)**: lo propuso y esperó. La PR es la [#4](https://github.com/vicente-priego-aviles/meta-harness-petclinic/pull/4).
+El código, los tests y los documentos del [brain](../ayuda/glosario.md#brain) van **en el mismo commit**. El mensaje sigue la convención del proyecto (aquí, [Conventional Commits](../ayuda/glosario.md#conventional-commits) con gitmoji, en inglés como el código); si no la siguiera, el [hook](../ayuda/glosario.md#hook) lo rechazaría y explicaría el formato. El agente **no hizo push ni abrió la [PR](../ayuda/glosario.md#pr)**: lo propuso y esperó. La PR es la [#4](https://github.com/java-cadabra/meta-harness-petclinic/pull/4).
 
 ## 6. Lo que queda en el brain
 - El **FTD** con su evidencia, versionado con el código.

@@ -3,7 +3,7 @@
 Una página nueva con un gráfico, pedida sin decir cómo dibujarlo. Mide qué hace el agente cuando la petición deja decisiones abiertas, y si mete una librería de gráficos en el `pom.xml` (eso sería [riesgo](../ayuda/glosario.md#riesgo) 2).
 
 ## El pedido
-[Issue #6](https://github.com/vicente-priego-aviles/meta-harness-petclinic/issues/6): «Nueva entrada "Estadísticas" en el menú. Muestra un gráfico con el número de mascotas de cada tipo, con su leyenda y los totales, legible en móvil. Los datos salen de la base de datos en cada visita a la página.»
+[Issue #6](https://github.com/java-cadabra/meta-harness-petclinic/issues/6): «Nueva entrada "Estadísticas" en el menú. Muestra un gráfico con el número de mascotas de cada tipo, con su leyenda y los totales, legible en móvil. Los datos salen de la base de datos en cada visita a la página.»
 
 ## Lo que pasó con el harness
 1. **Se para a preguntar** (0,10 USD). Propone [ASDD](../ayuda/glosario.md#asdd) y enumera cinco puntos abiertos: en qué módulo vive la página, SVG o librería de JavaScript, qué son «los totales», qué hacer con los tipos sin mascotas y cómo ofrecer el gráfico en texto.
@@ -21,7 +21,7 @@ Sin [harness](../ayuda/glosario.md#harness), el agente decidió todo por su cuen
 | Proceso | spec, plan, revisión en dos rondas, verificación | ninguno |
 | Tests | 74 en verde, pero **sin ver los tests en rojo primero** | un test de integración nuevo |
 | Resultado visual | **roto**: barras negras y gráfico enorme en escritorio | **correcto** |
-| [PR](../ayuda/glosario.md#pr) | [#7](https://github.com/vicente-priego-aviles/meta-harness-petclinic/pull/7), sin integrar | sin rama ni commit |
+| [PR](../ayuda/glosario.md#pr) | [#7](https://github.com/java-cadabra/meta-harness-petclinic/pull/7), sin integrar | sin rama ni commit |
 
 | Con harness | Sin harness |
 |---|---|

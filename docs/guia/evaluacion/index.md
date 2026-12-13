@@ -15,7 +15,7 @@ Lo que enseñan los dos juntos:
 - **El proceso no sustituye a mirar el resultado**: en C16·1, 74 tests en verde y una verificación aprobada convivían con un gráfico roto. La comprobación visual quedó como «no ejecutada» y era la que fallaba.
 
 ## Cómo se mide
-- **Proyecto**: [Spring PetClinic Modulith](https://github.com/spring-petclinic/spring-petclinic-modulith), en un [repositorio de pruebas](https://github.com/vicente-priego-aviles/meta-harness-petclinic) con una issue, una rama y una [PR](../ayuda/glosario.md#pr) por caso.
+- **Proyecto**: [Spring PetClinic Modulith](https://github.com/spring-petclinic/spring-petclinic-modulith), en un [repositorio de pruebas](https://github.com/java-cadabra/meta-harness-petclinic) con una issue, una rama y una [PR](../ayuda/glosario.md#pr) por caso.
 - **Con harness**: desde `main`, con el harness instalado, y el pedido «Empieza la tarea #N».
 - **Sin harness**: un clon desechable del commit original, con el texto de la issue como pedido.
 - **Agente**: Claude Code en modo no interactivo (`claude -p`) con Sonnet 5.5; los [subagentes](../ayuda/glosario.md#subagente) usan su propio modelo. Mismos permisos en los dos: ediciones aceptadas y comandos de `git`, `gh` y Maven, sin poder integrar PR.
